@@ -39,6 +39,6 @@ Want to stop pausing altogether? Disable the script from the menu; it won't run 
 
 ## Usage
 
-Download the [Latest Release](https://github.com/Leviatan1121/WindowsUpdatePauser/releases/download/latest/WindowsUpdatePauser.bat) and run the `.bat` file like any other executable file.<br>Double-click, choose your option, and you're done.
+Download the [Latest Release](https://github.com/Leviatan1121/WindowsUpdatePauser/releases/latest/download/WindowsUpdatePauser.bat) and run the `.bat` file like any other executable file.<br>Double-click, choose your option, and you're done.
 
 **Requirements:** Windows 10 or later. The "all users" option requires running as administrator when prompted.
