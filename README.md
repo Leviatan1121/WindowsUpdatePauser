@@ -1,4 +1,4 @@
-# WindowsUpdatePauser
+# <div align="center">Windows Update Pauser</div>
 
 <div align="center">
 
